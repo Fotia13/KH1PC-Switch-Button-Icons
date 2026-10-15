@@ -1,0 +1,365 @@
+title: Switch Button Icons
+originalAuthor: Fotia13
+description: Textures from Nintendo Switch ver over 3rd layout. Works in every languages for every PC versions.
+dependencies: 
+assets:
+- name: remastered/menu/win.dat/UK_win_dat9.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat9.png
+- name: remastered/window_lrbutton.tm2/FR_window_lrbutton_tm240.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/window_lrbutton.tm2/FR_window_lrbutton_tm240.png
+- name: remastered/window_lrbutton.tm2/GR_window_lrbutton_tm240.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/window_lrbutton.tm2/GR_window_lrbutton_tm240.png
+- name: remastered/window_lrbutton.tm2/IT_window_lrbutton_tm240.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/window_lrbutton.tm2/IT_window_lrbutton_tm240.png
+- name: remastered/window_lrbutton.tm2/SP_window_lrbutton_tm240.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/window_lrbutton.tm2/SP_window_lrbutton_tm240.png
+- name: remastered/window_lrbutton.tm2/UK_window_lrbutton_tm240.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/window_lrbutton.tm2/UK_window_lrbutton_tm240.png
+- name: remastered/menu/win.dat/FR_win_dat0.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat0.png
+- name: remastered/menu/win.dat/FR_win_dat0_other.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat0_other.png
+- name: remastered/menu/win.dat/FR_win_dat0_ps.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat0_ps.png
+- name: remastered/menu/win.dat/FR_win_dat0_xbox.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat0_xbox.png
+- name: remastered/menu/win.dat/FR_win_dat1.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat1.png
+- name: remastered/menu/win.dat/FR_win_dat2.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat2.png
+- name: remastered/menu/win.dat/FR_win_dat3.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat3.png
+- name: remastered/menu/win.dat/FR_win_dat4.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat4.png
+- name: remastered/menu/win.dat/FR_win_dat5.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat5.png
+- name: remastered/menu/win.dat/FR_win_dat6.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat6.png
+- name: remastered/menu/win.dat/FR_win_dat7.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat7.png
+- name: remastered/menu/win.dat/FR_win_dat8.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat8.png
+- name: remastered/menu/win.dat/FR_win_dat9.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_dat9.png
+- name: remastered/menu/win.dat/FR_win_datc.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_datc.png
+- name: remastered/menu/win.dat/FR_win_datd.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_datd.png
+- name: remastered/menu/win.dat/FR_win_date.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_date.png
+- name: remastered/menu/win.dat/FR_win_datf.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/FR_win_datf.png
+- name: remastered/menu/win.dat/GR_win_dat0.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat0.png
+- name: remastered/menu/win.dat/GR_win_dat0_other.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat0_other.png
+- name: remastered/menu/win.dat/GR_win_dat0_ps.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat0_ps.png
+- name: remastered/menu/win.dat/GR_win_dat0_xbox.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat0_xbox.png
+- name: remastered/menu/win.dat/GR_win_dat1.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat1.png
+- name: remastered/menu/win.dat/GR_win_dat2.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat2.png
+- name: remastered/menu/win.dat/GR_win_dat3.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat3.png
+- name: remastered/menu/win.dat/GR_win_dat4.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat4.png
+- name: remastered/menu/win.dat/GR_win_dat5.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat5.png
+- name: remastered/menu/win.dat/GR_win_dat6.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat6.png
+- name: remastered/menu/win.dat/GR_win_dat7.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat7.png
+- name: remastered/menu/win.dat/GR_win_dat8.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat8.png
+- name: remastered/menu/win.dat/GR_win_dat9.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_dat9.png
+- name: remastered/menu/win.dat/GR_win_datc.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_datc.png
+- name: remastered/menu/win.dat/GR_win_datd.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_datd.png
+- name: remastered/menu/win.dat/GR_win_date.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_date.png
+- name: remastered/menu/win.dat/GR_win_datf.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/GR_win_datf.png
+- name: remastered/menu/win.dat/IT_win_dat0.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat0.png
+- name: remastered/menu/win.dat/IT_win_dat0_other.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat0_other.png
+- name: remastered/menu/win.dat/IT_win_dat0_ps.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat0_ps.png
+- name: remastered/menu/win.dat/IT_win_dat0_xbox.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat0_xbox.png
+- name: remastered/menu/win.dat/IT_win_dat1.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat1.png
+- name: remastered/menu/win.dat/IT_win_dat2.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat2.png
+- name: remastered/menu/win.dat/IT_win_dat3.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat3.png
+- name: remastered/menu/win.dat/IT_win_dat4.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat4.png
+- name: remastered/menu/win.dat/IT_win_dat5.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat5.png
+- name: remastered/menu/win.dat/IT_win_dat6.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat6.png
+- name: remastered/menu/win.dat/IT_win_dat7.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat7.png
+- name: remastered/menu/win.dat/IT_win_dat8.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat8.png
+- name: remastered/menu/win.dat/IT_win_dat9.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_dat9.png
+- name: remastered/menu/win.dat/IT_win_datc.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_datc.png
+- name: remastered/menu/win.dat/IT_win_datd.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_datd.png
+- name: remastered/menu/win.dat/IT_win_date.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_date.png
+- name: remastered/menu/win.dat/IT_win_datf.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/IT_win_datf.png
+- name: remastered/menu/win.dat/SP_win_dat0.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat0.png
+- name: remastered/menu/win.dat/SP_win_dat0_other.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat0_other.png
+- name: remastered/menu/win.dat/SP_win_dat0_ps.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat0_ps.png
+- name: remastered/menu/win.dat/SP_win_dat0_xbox.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat0_xbox.png
+- name: remastered/menu/win.dat/SP_win_dat1.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat1.png
+- name: remastered/menu/win.dat/SP_win_dat2.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat2.png
+- name: remastered/menu/win.dat/SP_win_dat3.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat3.png
+- name: remastered/menu/win.dat/SP_win_dat4.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat4.png
+- name: remastered/menu/win.dat/SP_win_dat5.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat5.png
+- name: remastered/menu/win.dat/SP_win_dat6.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat6.png
+- name: remastered/menu/win.dat/SP_win_dat7.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat7.png
+- name: remastered/menu/win.dat/SP_win_dat8.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat8.png
+- name: remastered/menu/win.dat/SP_win_dat9.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_dat9.png
+- name: remastered/menu/win.dat/SP_win_datc.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_datc.png
+- name: remastered/menu/win.dat/SP_win_datd.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_datd.png
+- name: remastered/menu/win.dat/SP_win_date.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_date.png
+- name: remastered/menu/win.dat/SP_win_datf.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/SP_win_datf.png
+- name: remastered/menu/win.dat/UK_win_dat0.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat0.png
+- name: remastered/menu/win.dat/UK_win_dat0_other.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat0_other.png
+- name: remastered/menu/win.dat/UK_win_dat0_ps.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat0_ps.png
+- name: remastered/menu/win.dat/UK_win_dat0_xbox.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat0_xbox.png
+- name: remastered/menu/win.dat/UK_win_dat1.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat1.png
+- name: remastered/menu/win.dat/UK_win_dat2.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat2.png
+- name: remastered/menu/win.dat/UK_win_dat3.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat3.png
+- name: remastered/menu/win.dat/UK_win_dat4.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat4.png
+- name: remastered/menu/win.dat/UK_win_dat5.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat5.png
+- name: remastered/menu/win.dat/UK_win_dat6.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat6.png
+- name: remastered/menu/win.dat/UK_win_dat7.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat7.png
+- name: remastered/menu/win.dat/UK_win_dat8.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_dat8.png
+- name: remastered/menu/win.dat/UK_win_datc.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_datc.png
+- name: remastered/menu/win.dat/UK_win_datd.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_datd.png
+- name: remastered/menu/win.dat/UK_win_date.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_date.png
+- name: remastered/menu/win.dat/UK_win_datf.png
+  method: copy
+  source:
+  - name: kh1_first/remastered/menu/win.dat/UK_win_datf.png
